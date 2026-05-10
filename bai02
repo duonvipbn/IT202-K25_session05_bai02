@@ -1,0 +1,9 @@
+Thiếu mệnh đề ORDER BY: dữ liệu trong bảngkhông có thứ tự mặc định
+dùng LIMIT 5 mà không sắp xếp hệ thống sẽ bốc đại 5 dòng đầu tiên nó thấy trên ổ đĩa thứ tự này có thể thay đổi ngẫu nhiên
+
+ép máy tính sắp xếp theo thời gian giảm dần DESC trước khi lấy 5 dòng đầu
+SQL
+SELECT restaurant_name, created_at
+FROM Restaurants
+ORDER BY created_at DESC
+LIMIT 5;
